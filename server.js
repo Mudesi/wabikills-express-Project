@@ -2,27 +2,24 @@
 // 1. Import Express
 const express = require('express');
 
-// 2. Create an Express application
+// 2. Create Express application
 const app = express();
 
-// 3. Middleware to read JSON data
-app.use(express.json());
-
-// 4. Middleware to read form data
+// 3. Middleware to read HTML form data
 app.use(express.urlencoded({ extended: true }));
 
-// 5. Create GET route
+// 4. Home route
 app.get('/', (req, res) => {
     res.send('Welcome to WabiSkills 9th Round!');
 });
 
-// 6. Create POST route
+// 5. Registration route
 app.post('/register', (req, res) => {
 
-    // Get student information
+    // Get form data
     const { fullName, email, course } = req.body;
 
-    // Send successful response
+    // Display submitted information
     res.send(`
         <h2>Registration Successful!</h2>
         <p>Full Name: ${fullName}</p>
@@ -31,7 +28,7 @@ app.post('/register', (req, res) => {
     `);
 });
 
-// 7. Start the server
+// 6. Start the server
 const PORT = 3000;
 
 app.listen(PORT, () => {
