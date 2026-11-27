@@ -6,18 +6,17 @@
     <body>
         <h1>Student Registration</h1>
         <form action="http://localhost:3000/register" method="POST">
-            <label for="fullName">Full Name:</label>
-            <input type="text" id="fullName" name="fullName" required><br><br>
+            <label>Full Name:</label>
+            <input type="text" name="fullName" required><br><br>
 
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" required><br><br>
-
-            <label for="course">Course:</label>
-            <select id="course" name="course" required>
+            <label>Email:</label>
+            <input type="email"  name="email" required><br><br>
+            <label>Course:</label>
+            <select name="course" required>
                 <option value="">Select a course</option>
                 <option value="Web Development">Web Development</option>
-                <option value="Data Science">Data Science</option>
-                <option value="Mobile Development">Mobile Development</option>
+                <option value="Data Science">Python</option>
+                <option value="Mobile Development">Java</option>
             </select><br><br>
             <input type="submit" value="Register">
         </form>
